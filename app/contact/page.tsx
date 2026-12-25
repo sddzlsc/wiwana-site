@@ -98,7 +98,7 @@ export default function ContactPage() {
           <div className="section-head">
             <div>
               <p className="eyebrow">What happens next</p>
-              <h2 className="section-title">Three short steps, no pressure.</h2>
+              <h2 className="section-title">Four short steps, no pressure.</h2>
             </div>
             <p className="section-intro">
               The first call is a fit check. If we are not the right people for the job,
