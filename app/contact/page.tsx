@@ -53,6 +53,10 @@ export default function ContactPage() {
               <strong>Email</strong>
               <a href={emailHref} style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>{site.email}</a>
             </p>
+            <p>
+              <strong>Phone</strong>{" "}
+              <a href={site.phoneHref} style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>{site.phoneDisplay}</a>
+            </p>
           </div>
         }
       />

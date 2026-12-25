@@ -5,6 +5,8 @@ export const site = {
   description:
     "Wiwana designs and ships AI-native websites, web apps and cross-platform mobile apps for teams in the US, Canada, UK/EU and Australia. Senior engineers, fixed scope, production quality.",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "sddzlsc@gmail.com",
+  phoneDisplay: "+86 183 1585 2058",
+  phoneHref: "tel:+8618315852058",
   markets: ["United States", "Canada", "United Kingdom & EU", "Australia"],
   updated: "2026-12-25",
 } as const;

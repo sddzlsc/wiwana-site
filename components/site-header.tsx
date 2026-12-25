@@ -74,6 +74,8 @@ export function SiteHeader() {
             </Link>
             <p className="mobile-contact">
               {site.email}
+              <br />
+              {site.phoneDisplay}
             </p>
           </nav>
         </div>

@@ -56,6 +56,7 @@ export function SiteFooter() {
             <p className="footer-label">Start a project</p>
             <ul>
               <li><a href={mailto("Website or app project")}>{site.email}</a></li>
+              <li><a href={site.phoneHref}>{site.phoneDisplay}</a></li>
               <li><Link href="/contact/">What to tell us</Link></li>
               <li>
                 <a href="https://greenfde.com/">Need AI agents or FDEs? <ArrowUpRight /></a>
@@ -67,6 +68,7 @@ export function SiteFooter() {
         <div className="footer-bottom">
           <span>© 2026 Wiwana. Websites and apps that do real work.</span>
           <span className="footer-legal">
+            <button type="button" data-consent-open>Cookie settings</button>
             <Link href="/privacy/">Privacy</Link>
             <Link href="/terms/">Terms</Link>
           </span>

@@ -24,12 +24,15 @@ npx serve out
 
 ## Contact and env
 
+- Phone: +86 183 1585 2058.
+
 - Default contact email is `sddzlsc@gmail.com` (in `lib/site.ts` and `.env.example`).
 - `NEXT_PUBLIC_SITE_URL` defaults to `https://wiwana.com`.
-- Optional `NEXT_PUBLIC_GA_ID`, `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION`, `NEXT_PUBLIC_BING_SITE_VERIFICATION`.
+- `NEXT_PUBLIC_GA_ID` is set in Vercel (Production) to a new GA4 property; analytics only loads after consent.
+- Optional `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION`, `NEXT_PUBLIC_BING_SITE_VERIFICATION`.
 - **Create a separate GA4 property for Wiwana**; do not reuse the old wiwana.com GA4 property.
 
-## Pricing assumptions (proposed 2026-12-25)
+## Pricing (confirmed 2026-12-25 by owner)
 
 Focused website from US$1,900; web app/MVP from US$4,900; cross-platform mobile app from US$6,900; care from US$300/month. Edit `lib/site.ts` and the pricing page if these change. These are starting points, not a contract.
 
