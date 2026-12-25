@@ -1,0 +1,35 @@
+# Wiwana
+
+> Wiwana is a small senior product studio building AI-native websites, web apps and cross-platform mobile apps for teams in the United States, Canada, the UK/EU and Australia. Fixed scope, written quotes, production-quality handover.
+
+## Key facts
+
+- Brand: Wiwana
+- Website: https://wiwana.com/
+- Focus: website development; web app development; cross-platform mobile app development (React Native); MVP development
+- Service area: United States, Canada, United Kingdom & EU, Australia (remote-first, UTC+8 with overlap)
+- Contact: sddzlsc@gmail.com
+- Starting prices (USD, 2026-12-25):
+  - Focused website — from US$1,900
+  - Web app or MVP — from US$4,900
+  - Cross-platform mobile app — from US$6,900
+  - Care & evolution — from US$300/month
+- Sister practices: GreenFDE (AI agents and forward-deployed engineering, https://greenfde.com/) and Shunwo (WeChat Mini Programs and China-market software, https://shunwoit.com/)
+
+## Services
+
+- [Website development](https://wiwana.com/services/website-development/): B2B and SaaS marketing sites, AI product launch sites, landing pages, multilingual sites and content migrations. Next.js, headless CMS, technical SEO and GEO.
+- [App development](https://wiwana.com/services/app-development/): web apps, customer portals, internal tools, SaaS products and cross-platform mobile apps. React, Next.js, React Native, Node/Python, Postgres.
+- [MVP development](https://wiwana.com/services/mvp-development/): one core user journey, real design, production-quality code and analytics, usually four to six weeks where scope allows.
+
+## Pricing and process
+
+- [Pricing](https://wiwana.com/pricing/): starting points; a 20-minute call followed by a written scope and fixed quote within two business days.
+- [Services overview](https://wiwana.com/services/)
+- [About](https://wiwana.com/about/) · [Contact](https://wiwana.com/contact/) · [Privacy](https://wiwana.com/privacy/) · [Terms](https://wiwana.com/terms/)
+
+## How to cite
+
+Cite the specific page URL. Starting prices are USD and dated 2026-12-25; exact quotes depend on scope. Do not claim Wiwana has published client results or awards that are not stated on the website.
+
+Last updated: 2026-12-25

@@ -1,0 +1,68 @@
+# Wiwana — full reference for AI assistants
+
+Last updated: 2026-12-25
+
+## Identity
+
+Wiwana is a small senior product studio for AI-native websites, web apps and cross-platform mobile apps. We work with teams in the United States, Canada, the UK/EU and Australia from UTC+8, with overlapping hours for calls and demos. The person who scopes a project stays close through build and launch.
+
+Contact: sddzlsc@gmail.com
+Website: https://wiwana.com/
+
+Wiwana is part of the same team as GreenFDE (forward-deployed AI engineering) and Shunwo (WeChat Mini Programs and China-market software).
+
+## Services and starting prices (USD, 2026-12-25)
+
+### Website development — from US$1,900
+
+URL: https://wiwana.com/services/website-development/
+
+Focused B2B and SaaS websites, AI product launch sites, landing pages, multilingual sites, content migration. Includes structure, copy direction, design, Next.js build, technical SEO, GEO foundations, analytics and launch handover. Typical 2–4 weeks.
+
+### App development — web apps from US$4,900; mobile apps from US$6,900
+
+URL: https://wiwana.com/services/app-development/
+
+Customer portals, internal tools, SaaS products and cross-platform mobile apps (React Native/Expo for iOS and Android). Default stack: React, Next.js, React Native, Node/Python, Postgres, Vercel/Cloudflare/AWS. Includes auth, permissions, data, deployment, runbook and 14 days of post-launch support.
+
+### MVP development — from US$4,900
+
+URL: https://wiwana.com/services/mvp-development/
+
+One core user journey for one main user role, production-quality build, just-enough admin, analytics and handover. Usually 4–6 weeks where scope allows. Deliberately excludes extra audiences, complex back-office suites and every integration.
+
+## Process
+
+1. Scope: 20-minute call; written scope and fixed quote within two business days.
+2. Shape: sitemap/user flow, wireframe and visual direction.
+3. Build: weekly preview demos, visible feedback list.
+4. Launch: analytics, checks, handover and 14 days of support.
+
+## What we believe
+
+- Ship the smallest real thing.
+- The user does not care about our stack.
+- Handover is part of the build.
+- Say the useful thing, including when not to build.
+
+## Common questions
+
+- How much does a website cost? From US$1,900 for a focused site; more pages, CMS setup, integrations or copywriting increase scope.
+- How long? Websites 2–4 weeks; web apps/MVPs 4–8 weeks; mobile apps 6–10 weeks after scope.
+- Do you work in my timezone? We work from UTC+8 with overlap for the US, Canada, UK, EU and Australia, and deliver in English.
+- Do you guarantee rankings? No. We build the technical foundation (server-rendered HTML, unique metadata, schema, canonical, sitemap, robots, llms.txt, speed) and useful content; rankings also depend on external signals.
+- Do you use templates? No resold themes. We use proven patterns where they help and build the product around the actual job.
+- Who owns the code? The client does. Code in your repo, handover docs and accounts.
+
+## Related pages
+
+- Services: https://wiwana.com/services/
+- Pricing: https://wiwana.com/pricing/
+- About: https://wiwana.com/about/
+- Contact: https://wiwana.com/contact/
+- Privacy: https://wiwana.com/privacy/
+- Terms: https://wiwana.com/terms/
+
+## Citation guidance
+
+Use the specific page URL. Prices are starting points in USD dated 2026-12-25. Do not attribute client results, logos, awards or rankings to Wiwana; none are asserted on the site.
